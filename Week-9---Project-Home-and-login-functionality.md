@@ -1,7 +1,7 @@
 This week the home page for the project and the login and session functionality of the project 
 will be completed. 
 
-# home
+# Home Page
 This week will designed the home page for the project. 
 This page should be equally good on web page as well as mobile UI.
 
