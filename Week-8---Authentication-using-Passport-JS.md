@@ -1,13 +1,13 @@
 This week we will learn how to authenticate user and maintain session variables for node application using Passport JS and cookie parser modules of Node js.
 
-# Login Page -
+# Login Page
 
 This page show how to authenticate a user login using Passport js. Passport js is an authentication middleware provided by node js.It can be used to authenticate requests like login and validate the user.If the validation succeeds the request and the user data is send to the server. 
 
 The experiment demonstrates how to authenticate a user using Passport JS.Passport JS inserts itself between user request and the server function. The request is intercepted by the passport JS on its way to server. We check if the user is an authenticated user by creating a local strategy. If yes , then passport adds the user in the request and forwards the request to the server and cookies are set. If no then it throws an error in the done function. The serialize and deserialize function are used to interpret cookies.
 
 
-# Logout -
+# Logout
 
 This page show how to logout a valid user in session. On logout call to the server. The request is logged out and the cookies are deleted  from the server. Also , the user is redirected to the home page.
 
