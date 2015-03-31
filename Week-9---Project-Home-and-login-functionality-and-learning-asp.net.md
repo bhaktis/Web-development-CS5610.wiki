@@ -1,0 +1,37 @@
+This week the home page for the project and the login and session functionality of the project 
+will be completed. 
+
+# Home Page
+This week will designed the home page for the project. 
+This page should be equally good on web page as well as mobile UI.
+
+# Registration and login
+User can register on the web page by filling the registration form. A user will have two roles. 
+- Admin 
+- General user
+Admin will be able to see the list of all the users registered on the web page. 
+on registering user will be redirected to the login page.
+The session should be maintained on login.
+
+
+    Adding ASP.Net experiments to this page
+
+    1. Simple calculator in asp.net
+     This page will built a simple calculator using ASP.NET and c#.
+            Following function are added to calculator:
+            1. Add
+            2. Substract
+            3. Multiply
+            4. Divide  
+
+    2. List and data in ASP>NET
+     This experiment will explain how to store data objects and retrieve them in asp.net.
+     The data in stored by creating class objects in code behind under namespace.
+    We have created a Item class in the server which maintains data about donatable items.
+    like description, quantity and data it was donated.
+    This is retireved in the aspx page load function and set in the session .
+    Later the list is renderend as table.
+
+The page is currently under design.
+
+
